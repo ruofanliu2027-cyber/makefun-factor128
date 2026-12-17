@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Factor up to 128 integers below 2^62 into primes, fast in pure Python.
 
+Entry for "Crack 128 Big Numbers: Fastest Python Factorer": reads the
+sole /input/<id>.in (N, then N integers), writes each number's prime
+factors, non-decreasing with multiplicity, one line per number.
+
 Strategy
 --------
 1. Strip powers of two and prime factors up to 43 with one gcd against
